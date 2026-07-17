@@ -3,7 +3,7 @@
    Palette : papier kraft chaud, encre marine, rouge tampon postal,
    ciel pastel, jaune étiquette bagage, vert sauge, rose poussiéreux.
    ============================================================ */
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Special+Elite&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Special+Elite&display=swap');
 
 :root{
   --paper: #F6EFE0;
@@ -54,7 +54,7 @@ body::before{
 
 a{ color: inherit; }
 
-h1,h2,h3{ font-family:'Fraunces', serif; margin:0; }
+h1,h2,h3{ font-family:'Spectral', serif; margin:0; font-weight:600; }
 
 /* ---------------- Hero ---------------- */
 .hero{
@@ -75,10 +75,10 @@ h1,h2,h3{ font-family:'Fraunces', serif; margin:0; }
 }
 .hero h1{
   font-size: clamp(2.4rem, 6vw, 4.2rem);
-  font-weight: 600;
-  font-variation-settings: "opsz" 144;
+  font-weight: 700;
   color: var(--ink);
-  line-height: 1.02;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
 }
 .hero h1 span{
   display:block;
@@ -177,7 +177,7 @@ main{ max-width: 1180px; margin: 0 auto; padding: 28px 18px 80px; position:relat
 }
 .day-btn:hover{ transform: translateY(-3px); box-shadow: var(--shadow); }
 .day-btn .d-num{
-  font-family:'Fraunces', serif; font-weight:700; font-size:1.3rem; display:block;
+  font-family:'Spectral', serif; font-weight:700; font-size:1.3rem; display:block;
 }
 .day-btn .d-date{
   font-family:'Special Elite', monospace; font-size:.68rem; color: var(--ink-soft);
@@ -363,7 +363,7 @@ main{ max-width: 1180px; margin: 0 auto; padding: 28px 18px 80px; position:relat
 .map-popup{ max-width: 200px; }
 .map-popup img{ width:100%; border-radius:6px; margin-bottom:6px; display:block; }
 .map-popup .mp-time{ font-family:'Special Elite', monospace; font-size:.7rem; color: var(--stamp-red); }
-.map-popup h4{ font-family:'Fraunces', serif; font-size:1rem; margin: 2px 0 4px; }
+.map-popup h4{ font-family:'Spectral', serif; font-size:1rem; margin: 2px 0 4px; }
 .map-popup p{ font-size:.8rem; color: var(--ink-soft); margin:0; }
 
 /* ---------------- Récap tab ---------------- */
